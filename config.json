@@ -1,0 +1,42 @@
+{
+  "rfactor2_path": "C:/Program Files (x86)/Steam/steamapps/common/rFactor 2",
+  "setup_folder": "C:/Program Files (x86)/Steam/steamapps/common/rFactor 2/UserData/player/Settings/Belgiangp_1966",
+  "output_excel": "C:/Users/Zach/Downloads/Laptime_outputs.xlsx",
+  "race_duration_seconds": 16,
+  "ui_positions": {
+    "garage_button": [1682, 167],
+    "load_button": [559, 518],
+    "drive_button": [2127, 1289],
+    "session_controls_button": [1270, 172],
+    "restart_race_button": [282, 516],
+    "return_to_menu_button": [1277, 644],
+    "setup_x_coordinate": 919,
+    "setup_positions": {
+      "1": 498,
+      "2": 546,
+      "3": 596,
+      "4": 643,
+      "5": 691,
+      "6": 738,
+      "7": 788,
+      "8_to_994": 817,
+      "995": 839,
+      "996": 885,
+      "997": 934,
+      "998": 982,
+      "999": 1029,
+      "1000": 1076
+    }
+  },
+  "delays": {
+    "game_launch": 3,
+    "after_drive_click": 3,
+    "after_ai_engage": 1,
+    "after_restart_race": 6,
+    "after_escape": 2,
+    "after_garage_click": 5,
+    "between_clicks": 1.5,
+    "track_loading": 5,
+    "menu_navigation": 2
+  }
+}
